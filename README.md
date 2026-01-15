@@ -1,0 +1,2 @@
+# SX-hasan
+işletim sistemi
